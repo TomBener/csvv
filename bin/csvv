@@ -1,0 +1,3 @@
+#!/bin/zsh
+# 用法：csvv <文件.csv> | csvv stop
+exec /opt/homebrew/bin/bun "${0:A:h:h}/src/cli.ts" "$@"
